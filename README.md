@@ -100,6 +100,6 @@ Older repositories reflect earlier work in data science and analytics.
 
 **Email:** [Mohsen.Bahremani@proton.me](mailto:Mohsen.Bahremani@proton.me)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0e76a8?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohsenba)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0e76a8?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohsenbaremani/)
 [![Medium](https://img.shields.io/badge/Medium-12100E?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@m.bahremani)
 [![Telegram](https://img.shields.io/badge/Telegram-0088cc?style=flat-square&logo=telegram&logoColor=white)](https://t.me/mohsenread)
