@@ -1,84 +1,100 @@
 # Hi, I'm Mohsen 👋
 
-I build **AI systems, secure data pipelines, and self-hosted infrastructure**.
+I build **secure AI systems** — gateways, policies, audit trails, and detection content that make LLM traffic safer and more visible.
 
 Currently focused on:
 
-- 🧠 LLM systems: RAG, local inference, multimodal AI
-- 🔐 Privacy & security: PHI redaction, audit logging, safe AI
-- ⚙️ Backend & infrastructure: FastAPI, Docker, Proxmox, Linux networking
-- 🌐 Full-stack apps: React, TypeScript, API-driven systems
+- 🔐 **AI security gateways** — policy enforcement, secret scanning, agent tool guardrails
+- 🧠 **LLM systems** — routing, RAG, privacy-preserving audit logging
+- 📡 **Detection engineering** — SIEM rules, Sigma, dashboards for AI workloads
+- ⚙️ **Backend & APIs** — FastAPI, Docker, REST services
+- 🌐 **Full-stack** — React, TypeScript (Refine, MUI)
 
 ---
 
 ## 🚧 Current Focus
 
-### Secure Clinical AI Inference Pipeline
+### [AIWall](https://github.com/MohsenBah/AIWall)
 
-An end-to-end system for querying synthetic patient records with a local LLM while enforcing privacy and security controls.
+A self-hosted **AI security gateway** for developers and teams.
 
-Planned components:
+AIWall sits between your apps and AI providers. You get visibility, policy enforcement, secret scanning, audit logging, cost tracking, and agent tool guardrails — without routing traffic through someone else's cloud.
 
-- FHIR-based synthetic data (OpenEMR + Synthea)
-- PHI detection & redaction (Microsoft Presidio)
-- Vector search (Qdrant / Chroma)
-- Local LLM inference (Ollama / llama.cpp)
-- FastAPI gateway with:
-  - prompt injection protection
-  - output filtering
-  - rate limiting
-  - audit logging
+**What ships today**
+
+- OpenAI-compatible proxy for clients, scripts, and coding tools
+- Secret scanning before prompts hit a provider
+- YAML policies (allow / warn / block / redact) with a control panel
+- Agent tool guardrails (risky shell/file actions → approve/deny)
+- Privacy-preserving audit log + cost tracking
+- Alerts via Telegram, webhook, or ntfy
+
+**Sister repos**
+
+| Repo | Role |
+|---|---|
+| [AIWall](https://github.com/MohsenBah/AIWall) | Core gateway |
+| [AIWall-detections](https://github.com/MohsenBah/AIWall-detections) | Wazuh / Sigma / Grafana packs |
+| [AIWall-redteam](https://github.com/MohsenBah/AIWall-redteam) | Adversarial tests and mitigation checks |
 
 ---
 
-## 🧪 Other Work
+## 🧪 Portfolio
 
-- Self-hosted AI + security lab (Proxmox, VLANs, DNS, monitoring)
-- Backend services with FastAPI (auth, logging, system design)
-- Frontend apps with React + TypeScript (Refine, MUI)
-- Earlier data science and ML projects
+### [MedSecLab](https://github.com/MohsenBah/MedSecLab)
+
+Reference architecture for securing clinical AI end-to-end: **attack → gateway → audit → SIEM detection → dashboard**, using only synthetic healthcare data.
+
+Covers PHI-aware filtering, structured audit logging, MITRE ATLAS–mapped detections, and a red-team program with remediated findings.
 
 ---
 
 ## 🛠 Tech Stack
 
-**Frontend**
-- React, TypeScript
-- MUI (Material UI), Refine
-- Vite
+**Backend & security**
 
-**Backend**
-- Python, FastAPI, Flask
-- REST APIs, authentication, rate limiting
+- Python, FastAPI
+- Policy engines, audit logging, REST APIs
+- Docker
 
-**AI / ML**
-- LLMs (Ollama, llama.cpp)
-- Embeddings, vector databases
+**AI / LLM**
+
+- LLM gateways and routing
+- Embeddings, vector search
+- Privacy / PHI-aware filtering
 - PyTorch, NLP
 
-**Data**
-- SQL, MySQL, Microsoft SQL Server
-- Pandas, NumPy, R
+**Detection & observability**
 
-**Infrastructure**
-- Linux, Docker, Proxmox
-- Networking, VLANs, DNS
-- Git, Bash
+- Wazuh, Sigma
+- Grafana / Loki-style log pipelines
+
+**Frontend**
+
+- React, TypeScript
+- MUI, Refine
+- Vite
+
+**Data**
+
+- SQL, Pandas, NumPy
+
+**Tooling**
+
+- Linux, Git, Bash
 
 ---
 
 ## 📌 Featured Projects
 
-Coming soon:
+- **[AIWall](https://github.com/MohsenBah/AIWall)** — self-hosted AI security gateway
+- **[MedSecLab](https://github.com/MohsenBah/MedSecLab)** — clinical AI security reference architecture
+- **[AIWall-detections](https://github.com/MohsenBah/AIWall-detections)** — detection packs for AIWall audit events
+- **[AIWall-redteam](https://github.com/MohsenBah/AIWall-redteam)** — red-team payloads and regression checks
 
-- Secure Clinical AI Inference Pipeline
-- Self-hosted AI + Security Lab
-- FastAPI Security Gateway
-
-Older repositories reflect my earlier work in data science and analytics.
+Older repositories reflect earlier work in data science and analytics.
 
 ---
-
 
 ## 📫 Contact
 
