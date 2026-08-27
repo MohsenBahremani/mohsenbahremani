@@ -14,7 +14,7 @@ Currently focused on:
 
 ## 🚧 Current Focus
 
-### [AIWall](https://github.com/MohsenBah/AIWall)
+### [AIWall](https://github.com/MohsenBahremani/AIWall)
 
 A self-hosted **AI security gateway** for developers and teams.
 
@@ -33,15 +33,15 @@ AIWall sits between your apps and AI providers. You get visibility, policy enfor
 
 | Repo | Role |
 |---|---|
-| [AIWall](https://github.com/MohsenBah/AIWall) | Core gateway |
-| [AIWall-detections](https://github.com/MohsenBah/AIWall-detections) | Wazuh / Sigma / Grafana packs |
-| [AIWall-redteam](https://github.com/MohsenBah/AIWall-redteam) | Adversarial tests and mitigation checks |
+| [AIWall](https://github.com/MohsenBahremani/AIWall) | Core gateway |
+| [AIWall-detections](https://github.com/MohsenBahremani/AIWall-detections) | Wazuh / Sigma / Grafana packs |
+| [AIWall-redteam](https://github.com/MohsenBahremani/AIWall-redteam) | Adversarial tests and mitigation checks |
 
 ---
 
 ## 🧪 Portfolio
 
-### [MedSecLab](https://github.com/MohsenBah/MedSecLab)
+### [MedSecLab](https://github.com/MohsenBahremani/MedSecLab)
 
 Reference architecture for securing clinical AI end-to-end: **attack → gateway → audit → SIEM detection → dashboard**, using only synthetic healthcare data.
 
@@ -87,10 +87,10 @@ Covers PHI-aware filtering, structured audit logging, MITRE ATLAS–mapped detec
 
 ## 📌 Featured Projects
 
-- **[AIWall](https://github.com/MohsenBah/AIWall)** — self-hosted AI security gateway
-- **[MedSecLab](https://github.com/MohsenBah/MedSecLab)** — clinical AI security reference architecture
-- **[AIWall-detections](https://github.com/MohsenBah/AIWall-detections)** — detection packs for AIWall audit events
-- **[AIWall-redteam](https://github.com/MohsenBah/AIWall-redteam)** — red-team payloads and regression checks
+- **[AIWall](https://github.com/MohsenBahremani/AIWall)** — self-hosted AI security gateway
+- **[MedSecLab](https://github.com/MohsenBahremani/MedSecLab)** — clinical AI security reference architecture
+- **[AIWall-detections](https://github.com/MohsenBahremani/AIWall-detections)** — detection packs for AIWall audit events
+- **[AIWall-redteam](https://github.com/MohsenBahremani/AIWall-redteam)** — red-team payloads and regression checks
 
 Older repositories reflect earlier work in data science and analytics.
 
