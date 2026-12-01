@@ -2,6 +2,8 @@
 
 I build **secure AI systems** — gateways, policies, audit trails, and detection content that make LLM traffic safer and more visible.
 
+[Portfolio](https://mohsenbahremani.github.io/) · [Contact me](https://mohsenbahremani.github.io/card/?s=github)
+
 Currently focused on:
 
 - 🔐 **AI security gateways** — policy enforcement, secret scanning, agent tool guardrails
@@ -98,8 +100,6 @@ Older repositories reflect earlier work in data science and analytics.
 
 ## 📫 Contact
 
-**Email:** [Mohsen.Bahremani@proton.me](mailto:Mohsen.Bahremani@proton.me)
+[![Contact me](https://img.shields.io/badge/Contact_me-Digital_card-3dba9a?style=for-the-badge)](https://mohsenbahremani.github.io/card/?s=github)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0e76a8?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohsenbaremani/)
-[![Medium](https://img.shields.io/badge/Medium-12100E?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@m.bahremani)
-[![Telegram](https://img.shields.io/badge/Telegram-0088cc?style=flat-square&logo=telegram&logoColor=white)](https://t.me/mohsenread)
+Save my contact, find my LinkedIn and email, or leave your details on my [digital card](https://mohsenbahremani.github.io/card/?s=github).
